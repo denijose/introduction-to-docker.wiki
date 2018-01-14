@@ -7,6 +7,9 @@ You can start by installing the community edition of Docker on your platform (Li
 `sudo apt-get update && printf 'y' | sudo apt-get install apt-transport-https  ca-certificates curl software-properties-common && curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add - && sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable" && sudo apt-get update && printf 'y' | sudo apt-get install docker-ce`
 
 ## Verification
-Run `sudo docker run hello-world` and if you can read the output to verify that the installation was successful. The output also contains the steps that were taken to run the hello-world image.
+Run `sudo docker run hello-world` and if you can read the output to verify that the installation was successful. The output also contains the steps that were taken to run the hello-world image. Now, lets get a little bit more adventurous and explore Docker. Read on!
+
+# Running Docker Containers - The Docker run
+  
 
 
